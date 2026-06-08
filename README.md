@@ -24,3 +24,18 @@ If GPU utilization is below 30%, the system marks the GPU as wasting.
 
 ```text
 gpu_is_wasting = 1
+
+## Current Status
+
+Project 2 is complete.
+
+Completed:
+- Python waste detector
+- Prometheus scraping
+- Grafana dashboard
+- Waste status metric
+- Waste cost metric
+- GitHub push
+
+Next:
+- Project 3: GPU Job Queue & Scheduling Simulator
